@@ -1,0 +1,5 @@
+- Supported Cloud-barista frameworks
+  - CB-Spider : connects all clouds in a single interface
+  - CB-Tumblebug : manages multi-cloud infrastructures
+  - CB-Ladybug : manages multi-cloud applications
+  - CB-Dragonfly : monitors multi-cloud services
