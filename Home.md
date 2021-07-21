@@ -1,4 +1,4 @@
-Welcome to the CB-Webtool wiki!
+Welcome to the CB-Waterstrider(CB-Webtool) wiki!
 ------------------------------
 
 ------------------ ![Waterstrider, the CB-Waterstrider mascot](https://github.com/cloud-barista/cb-webtool/...)------------------
