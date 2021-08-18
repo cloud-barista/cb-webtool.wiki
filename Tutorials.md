@@ -1,5 +1,5 @@
 
-### [CB-WaterStrider(Webtool) Tutorials]
+### [CB-WaterStrider(CB-Webtool) Tutorials]
 
 - Jun. 2021: **[PPT](https://www.slideshare.net/cloud-barista/cloudbarista-4-cbwaterstrider-cloudbarista-open-interfaces) / [Video](https://youtu.be/mWl9JTvsZe0)** in Cloud-Barista 4th Open Conference
   - CB-WaterStrider 개방형 인터페이스
