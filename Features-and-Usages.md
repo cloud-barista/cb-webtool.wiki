@@ -37,14 +37,16 @@ CB-WaterStrider(CB-Webtool)가 제공하는 주요 기능은 다음과 같고, �
 	
 ### 웹 도구의 특징
   - MCC를 갖는 NS환경에서 MCIS/MCAS를 운용
-  ※ MCC : Multi Cloud Connection, MCIS : Multi Cloud Infra Service, MCAS : Multi Cloud Application Service
+    ```  
+    ※ MCC : Multi Cloud Connection, MCIS : Multi Cloud Infra Service, MCAS : Multi Cloud Application Service
+    ```
     - NS는 이용자 또는 제공자의 역할에 따라 분리
     - 멀티 클라우드 서비스(MCIS, MCAS)는 서비스 내용 및 역할에 따라 세분화	
 	
 ### 웹 도구의 이용 순서
-  - 0. 웹 도구 다운로드/설치 및 환경 구성
-  - 1. 클라우드 연결 정의
-  - 2. 자원 등록 및 동기화
-  - 3. 서비스 등록/배포
-  - 4. 서비스 운영/관리
-  - 5. 모니터링 및 대시보드
+  0. 웹 도구 다운로드/설치 및 환경 구성
+  1. 클라우드 연결 정의
+  2. 자원 등록 및 동기화
+  3. 서비스 등록/배포
+  4. 서비스 운영/관리
+  5. 모니터링 및 대시보드
