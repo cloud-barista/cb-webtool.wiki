@@ -50,3 +50,41 @@ CB-WaterStrider(CB-Webtool)가 제공하는 주요 기능은 다음과 같고, �
   3. 서비스 등록/배포
   4. 서비스 운영/관리
   5. 모니터링 및 대시보드
+
+### 웹 도구 서비스 생성 Guide
+
+Step 1. Namespace 생성
+  (1) Namespace 생성
+    1. List of Name space 우측의 [Action▼]을 클릭하고 [Add]를 클릭
+	2. Namespace Resource를 등록하겠냐는 창이뜨면 [OK] 클릭
+	3. Create Name Space의 Name과 Description 값을 입력하고 [OK] 클릭
+	
+
+Step 2. Connection 생성
+  (1) Region 등록
+    1. 입력 버튼 클릭
+	2. Region을 등록하겠냐는 창이뜨면 [OK] 클릭
+	3. Add Region 창의 Name, Region ID, Zone ID을 입력하고 Provider를 선택하고 [OK] 클릭
+  (2) Credential 등록
+    1. 입력 버튼 클릭
+	2. Credential을 등록하겠냐는 창이뜨면 [OK] 클릭
+	3. Add Credential 창의 Name을 입력하고 Provider를 선택하면 Provider에 따라 필요한 Key, Value 값을 입력하고 [OK] 클릭
+  (3) Driver 등록
+    1. 입력 버튼 클릭
+	2. Driver를 등록하겠냐는 창이뜨면 [OK] 클릭
+	3. Add Credential 창의 Name, LibFileName을 입력하고 Provider를 선택하고 [OK] 클릭  
+  (4) Connection 생성
+    1. Provide, Connection Name을 입력한다.
+	2. 앞서 등록한 Region, Credential, Driver를 선택하고 [OK] 클릭
+
+Step 3. Resource 생성
+  (1) Network 생성
+  (2) Security 생성
+  (3) SSH Key 생성
+  (4) Server Image 생성
+  (5) Server Spec 생성
+  
+Step 4. Service 생성
+  (1) MCIS 생성
+  (2) MCKS 생성
+
