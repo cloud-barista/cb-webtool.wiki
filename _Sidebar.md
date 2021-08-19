@@ -4,3 +4,5 @@
 * [Tutorials](Tutorials)
 * Install & Start Guide
   * [Quick Start Guide](Quick-Start-Guide)
+* Features & Usage
+  * [Features & Usages](features-and-usages)
