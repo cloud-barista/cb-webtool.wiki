@@ -75,5 +75,22 @@ Step 3. Resource 생성<br>
 <br>  
 Step 4. Service 생성<br>
   (1) MCIS 생성<br>
+     1. MCIS 이름, 설명을 입력한다<br>
+     2. VM추가( +버튼) 버튼을 누른다<br>
+       . VM 이름, 설명을 입력한다.<br>
+       . Connection, VM Image, VM Spec 을 선택한다<br>
+       . 생성할 VM 갯수를 선택한다.<br>
+       . Done 버튼을 누르면 VM 목록에 추가된다<br>
+     3. Deploy 버튼을 누른다.<br>
+<br>
+<br>
   (2) MCKS 생성<br>
+     1. MCKS 이름, NetworkCni, PodCidr, ServiceCidr, ServiceDnsDomain을 입력한다.<br>
+     2. Control Plane을 설정한다.<br>
+       . Connection, control plane 갯수, VM Spec을 선택한다<br>
+     3. Worker 를 설정한다.<br>
+       . Connection, worker 갯수, VM Spec을 선택한다.<br>
+       . 다른 Connection, Spec 등으로 worker를 추가할 경우에는 Worker Add 버튼을 눌러 worker 정보를 입력한다.<br>
+     4. Deploy 버튼을 누른다<br>
+
 <br>
