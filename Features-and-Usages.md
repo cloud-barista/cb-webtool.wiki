@@ -107,13 +107,32 @@
  
 #### Step 4. Service 생성<br>
 &nbsp;&nbsp;(1) MCIS 생성<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. MCIS 이름, 설명을 입력한다<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. VM추가( +버튼) 버튼을 누른다<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. VM 이름, 설명을 입력한다.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Connection, VM Image, VM Spec 을 선택한다<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 생성할 VM 갯수를 선택한다.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Done 버튼을 누르면 VM 목록에 추가된다<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Deploy 버튼을 누른다.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. List Of MCIS 우측의 [Action▼]을 클릭하고 [Manage]의 [New]를 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. MCIS를 생성하겠냐는 창이뜨면 [OK] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3-1. `<Simple Mode>` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Name 과 Description(선택) 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Servers의 ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/assets/img/contents/server_add.png) 버튼 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Server Name, Description(선택) 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Provider를 선택하고 해당 CP로 등록한 Connection 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Resource 생성시 생성한 Spec, OS(Image), Access(SSH Key) 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 추가 수량에서 생성하고자 하는 Server의 개수를 선택하고 [Done] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Deploy] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;3-2. `<Import JSON file>` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. MCIS Import 우측의 [Import] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 생성해놓은 JSON 파일 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Deploy] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;3-3. `<Expert Mode>` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Name 과 Description(선택) 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Servers의 Expert를 [On]으로 변경하고 ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/assets/img/contents/server_add.png) 버튼 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Server Name, Description(선택) 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider/Region을 선택하고 해당 CP/Region으로 등록한 Cloud Connection 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* assist 버튼을 클릭하면 등록되어 있는 Data 조회 가능<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. OS Platform, HW Spec 선택하고 [Next]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* HW Spec 우측의 Assist를 클릭하면 사용자가 원하는 Spec 조건을 조회하여 선택 가능<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Network Name, CIDR Block, Subnet Name을 조회하여 선택하고 [Next]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Security Group, Access(SSH Key)를 조회하여 선택하고 [Next]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 추가 수량에서 생성하고자 하는 Server의 개수를 선택하고 [Done] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Deploy] 클릭<br>
 
 &nbsp;&nbsp;(2) MCKS 생성<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. MCKS 이름, NetworkCni, PodCidr, ServiceCidr, ServiceDnsDomain을 입력한다.<br>
