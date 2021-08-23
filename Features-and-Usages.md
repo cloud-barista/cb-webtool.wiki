@@ -111,7 +111,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. MCIS를 생성하겠냐는 창이뜨면 [OK] 클릭<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3-1. `<Simple Mode>` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Name 과 Description(선택) 값 입력<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Servers의 ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/assets/img/contents/server_add.png) 버튼 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Servers의 ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/wiki/image/cb-waterstrider-server-add.png) 버튼 클릭<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Server Name, Description(선택) 값 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Provider를 선택하고 해당 CP로 등록한 Connection 선택<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Resource 생성시 생성한 Spec, OS(Image), Access(SSH Key) 선택<br>
@@ -123,7 +123,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Deploy] 클릭<br>
 &nbsp;&nbsp;&nbsp;&nbsp;3-3. `<Expert Mode>` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Name 과 Description(선택) 값 입력<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Servers의 Expert를 [On]으로 변경하고 ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/assets/img/contents/server_add.png) 버튼 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Servers의 Expert를 [On]으로 변경하고 ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/wiki/image/cb-waterstrider-server-add.png) 버튼 클릭<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Server Name, Description(선택) 값 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider/Region을 선택하고 해당 CP/Region으로 등록한 Cloud Connection 선택<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* assist 버튼을 클릭하면 등록되어 있는 Data 조회 가능<br>
