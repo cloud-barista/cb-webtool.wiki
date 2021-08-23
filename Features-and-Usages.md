@@ -135,10 +135,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Deploy] 클릭<br>
 
 &nbsp;&nbsp;(2) MCKS 생성<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. MCKS 이름, NetworkCni, PodCidr, ServiceCidr, ServiceDnsDomain을 입력한다.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Control Plane을 설정한다.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Connection, control plane 갯수, VM Spec을 선택한다<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Worker 를 설정한다.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Connection, worker 갯수, VM Spec을 선택한다.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 다른 Connection, Spec 등으로 worker를 추가할 경우에는 Worker Add 버튼을 눌러 worker 정보를 입력한다.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. Deploy 버튼을 누른다<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. List Of MCKS 우측의 [Action▼]을 클릭하고 [New/Extend]를 클릭<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. MCKS Name 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. NetworkCni 를 선택하고 PodCidr, ServiceCidr, ServiceDnsDomain 값을 입력한다.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* 입력값 참조 : [CB-Ladybug 멀티클라우드 쿠버네티스 클러스터 생성](https://github.com/cloud-barista/cb-ladybug/wiki/Features-and-usages#1-%EB%A9%80%ED%8B%B0%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%BF%A0%EB%B2%84%EB%84%A4%ED%8B%B0%EC%8A%A4-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-%EC%83%9D%EC%84%B1)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Node Configuration 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Control Plane의 Provider, Connection Name, Spec을 선택하고 생성할 수(Count)를 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Worker의 Provider, Connection Name, Spec을 선택하고 생성할 수(Count)를 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Worker를 추가로 등록할 때는 하단의 [Worker Add] 버튼 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Deploy] 클릭<br>
