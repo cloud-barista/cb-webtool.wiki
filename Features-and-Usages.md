@@ -43,54 +43,83 @@
 
 ### 웹 도구 서비스 생성 Guide
 
-Step 1. Namespace 생성<br>
-  (1) Namespace 생성<br>
-    1. List of Name space 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
-    2. Namespace Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
-    3. Create Name Space의 Name과 Description 값을 입력하고 [OK] 클릭<br>
+#### Step 1. Namespace 생성<br>
+&nbsp;&nbsp;(1) Namespace 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. List of Name space 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Namespace Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Create Name Space의 Name과 Description 값을 입력하고 [OK] 클릭<br>
 	
-Step 2. Connection 생성<br>
-  (1) Region 등록<br>
-    1. 입력 버튼 클릭<br>
-    2. Region을 등록하겠냐는 창이뜨면 [OK] 클릭<br>
-    3. Add Region 창의 Name, Region ID, Zone ID을 입력하고 Provider를 선택하고 [OK] 클릭<br>
-  (2) Credential 등록<br>
-    1. 입력 버튼 클릭<br>
-    2. Credential을 등록하겠냐는 창이뜨면 [OK] 클릭<br>
-    3. Add Credential 창의 Name을 입력하고 Provider를 선택하면 Provider에 따라 필요한 Key, Value 값을 입력하고 [OK] 클릭<br>
-  (3) Driver 등록<br>
-    1. 입력 버튼 클릭<br>
-    2. Driver를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
-    3. Add Credential 창의 Name, LibFileName을 입력하고 Provider를 선택하고 [OK] 클릭<br>  
-  (4) Connection 생성<br>
-    1. Provide, Connection Name을 입력한다.<br>
-    2. 앞서 등록한 Region, Credential, Driver를 선택하고 [OK] 클릭<br>
-<br>
-Step 3. Resource 생성<br>
-  (1) Network 생성<br>
-  (2) Security 생성<br>
-  (3) SSH Key 생성<br>
-  (4) Server Image 생성<br>
-  (5) Server Spec 생성<br>
-<br>  
-Step 4. Service 생성<br>
-  (1) MCIS 생성<br>
-     1. MCIS 이름, 설명을 입력한다<br>
-     2. VM추가( +버튼) 버튼을 누른다<br>
-       . VM 이름, 설명을 입력한다.<br>
-       . Connection, VM Image, VM Spec 을 선택한다<br>
-       . 생성할 VM 갯수를 선택한다.<br>
-       . Done 버튼을 누르면 VM 목록에 추가된다<br>
-     3. Deploy 버튼을 누른다.<br>
-<br>
-<br>
-  (2) MCKS 생성<br>
-     1. MCKS 이름, NetworkCni, PodCidr, ServiceCidr, ServiceDnsDomain을 입력한다.<br>
-     2. Control Plane을 설정한다.<br>
-       . Connection, control plane 갯수, VM Spec을 선택한다<br>
-     3. Worker 를 설정한다.<br>
-       . Connection, worker 갯수, VM Spec을 선택한다.<br>
-       . 다른 Connection, Spec 등으로 worker를 추가할 경우에는 Worker Add 버튼을 눌러 worker 정보를 입력한다.<br>
-     4. Deploy 버튼을 누른다<br>
+#### Step 2. Connection 생성<br>
+&nbsp;&nbsp;(1) Region 등록<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/assets/img/contents/btn_write_s.png) 버튼 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Region을 등록하겠냐는 창이뜨면 [OK] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Add Region 창의 Name, Region ID, Zone ID을 입력하고 Provider를 선택하고 [OK] 클릭<br>
+  
+&nbsp;&nbsp;(2) Credential 등록<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/assets/img/contents/btn_write_s.png) 버튼 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Credential을 등록하겠냐는 창이뜨면 [OK] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Add Credential 창의 Name을 입력하고 Provider를 선택하면 Provider에 따라 필요한 Key, Value 값을 입력하고 [OK] 클릭<br>
+  
+&nbsp;&nbsp;(3) Driver 등록<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/assets/img/contents/btn_write_s.png) 버튼 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Driver를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Add Credential 창의 Name, LibFileName을 입력하고 Provider를 선택하고 [OK] 클릭<br>  
+  
+&nbsp;&nbsp;(4) Connection 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Provide, Connection Name을 입력한다.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. 앞서 등록한 Region, Credential, Driver를 선택하고 [OK] 클릭<br>
 
-<br>
+#### Step 3. Resource 생성<br>
+&nbsp;&nbsp;(1) Network 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Network(VPC) 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Network Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. VPC Name과 Description(선택) 값을 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. CIDR Block과 Subnet을 입력하고 [OK] 클릭<br>
+
+&nbsp;&nbsp;(2) Security 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Security Group 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Security Group Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Security Group Name과 Description(선택) 값을 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Network Resource에서 생성한 VPC ID를 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Firewall RuleSet의 Inbound/Outbound 규칙을 입력하고 [OK] 클릭<br>
+
+&nbsp;&nbsp;(3) SSH Key 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Server SSH Key 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. SSH key Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. SSH Key Name 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택하고 [OK] 클릭<br>
+
+&nbsp;&nbsp;(4) Server Image 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Server Image 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Image Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Image Name, CSP Image ID, CSP Image Name, GuestOS, Description(선택) 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;＊Assist 버튼을 클릭하면 선택한 Connection에 등록되어있는 CSP Image ID를 조회하여 선택 가능<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택하고 [OK] 클릭<br>
+
+&nbsp;&nbsp;(5) Server Spec 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Server Spec 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Spec Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Spec Name, CSP Spec Name 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;＊Assist 버튼을 클릭하면 선택한 Connection에 등록되어있는 CSP Spec Name을 조회하여 선택 가능<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택하고 [OK] 클릭<br>
+ 
+#### Step 4. Service 생성<br>
+&nbsp;&nbsp;(1) MCIS 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. MCIS 이름, 설명을 입력한다<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. VM추가( +버튼) 버튼을 누른다<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. VM 이름, 설명을 입력한다.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Connection, VM Image, VM Spec 을 선택한다<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 생성할 VM 갯수를 선택한다.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Done 버튼을 누르면 VM 목록에 추가된다<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Deploy 버튼을 누른다.<br>
+
+&nbsp;&nbsp;(2) MCKS 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. MCKS 이름, NetworkCni, PodCidr, ServiceCidr, ServiceDnsDomain을 입력한다.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Control Plane을 설정한다.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Connection, control plane 갯수, VM Spec을 선택한다<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Worker 를 설정한다.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Connection, worker 갯수, VM Spec을 선택한다.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 다른 Connection, Spec 등으로 worker를 추가할 경우에는 Worker Add 버튼을 눌러 worker 정보를 입력한다.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. Deploy 버튼을 누른다<br>
