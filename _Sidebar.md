@@ -6,7 +6,7 @@
 * Features & Usage
   * [Features & Usages](features-and-usages)
 * Design
-  * [CB-Waterstrider Overview]
-  * [CB-Waterstrider Architecture](CB-Waterstrider -Architecture)
-  * [CB-Waterstrider Features](CB-Waterstrider -Features)
+  * [CB-Waterstrider Overview](CB-Waterstrider-Overview)
+  * [CB-Waterstrider Architecture](CB-Waterstrider-Architecture)
+  * [CB-Waterstrider Features](CB-Waterstrider-Features)
 * [Roadmap](CB-Waterstrider-Roadmap)
