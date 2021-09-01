@@ -3,7 +3,7 @@
 &nbsp;&nbsp;Cloud-Barista 시스템 사용자에게 개방형 인터페이스를 제공하는 CB-Waterstrider 서브시스템은 아래의 그림에서 보는 바와 같이 공통 플랫폼 개방형 API, 웹 인터페이스 및 CLI 인터페이스로 구성되며, 제공 기능은 다음과 같다.
 
 <p align="center">
-<img width="40%" Height="40%" src="https://github.com/cloud-barista/cb-webtool/blob/master/src/static/wiki/image/cb-waterstrider-architecture.png">
+<img width="50%" Height="50%" src="https://github.com/cloud-barista/cb-webtool/blob/master/src/static/wiki/image/cb-waterstrider-architecture.png">
 <br>
 <b>그림 : 공통 프레임워크를 위한 개방형 API 및 도구 구조도</b>
 </p>
