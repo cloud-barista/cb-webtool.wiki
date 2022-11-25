@@ -34,12 +34,12 @@
 	- 멀티 클라우드 인프라/서비스 운용(Life Cycle)
 	
 ### 웹 도구의 특징
-  - MCC를 갖는 NS환경에서 MCIS/MCAS를 운용
+  - MCC를 갖는 NS환경에서 MCIS/MCKS를 운용
     ```  
-    ※ MCC : Multi Cloud Connection, MCIS : Multi Cloud Infra Service, MCAS : Multi Cloud Application Service
+    ※ MCC : Multi Cloud Connection, MCIS : Multi Cloud Infra Service, MCKS : Multi Cloud Kubernetes Service
     ```
     - NS는 이용자 또는 제공자의 역할에 따라 분리
-    - 멀티 클라우드 서비스(MCIS, MCAS)는 서비스 내용 및 역할에 따라 세분화	
+    - 멀티 클라우드 서비스(MCIS, MCKS)는 서비스 내용 및 역할에 따라 세분화	
 
 ### 웹 도구 서비스 생성 Guide
 
@@ -72,63 +72,77 @@
 #### Step 3. Resource 생성<br>
 &nbsp;&nbsp;(1) Network 생성<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Network(VPC) 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Network Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. VPC Name과 Description(선택) 값을 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. VPC Name과 Description(선택) 값을 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. CIDR Block과 Subnet을 입력하고 [OK] 클릭<br>
 
 &nbsp;&nbsp;(2) Security 생성<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Security Group 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Security Group Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Security Group Name과 Description(선택) 값을 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Security Group Name과 Description(선택) 값을 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Network Resource에서 생성한 VPC ID를 선택<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Firewall RuleSet의 Inbound/Outbound 규칙을 입력하고 [OK] 클릭<br>
 
 &nbsp;&nbsp;(3) SSH Key 생성<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Server SSH Key 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. SSH key Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. SSH Key Name 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. SSH Key Name 값 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택하고 [OK] 클릭<br>
 
-&nbsp;&nbsp;(4) Server Image 생성<br>
+&nbsp;&nbsp;(4) Server Spec 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Server Spec 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Spec Name, CSP Spec Name 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;＊Assist 버튼을 클릭하면 선택한 Connection에 등록되어있는 CSP Spec Name을 조회하여 선택 가능<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택하고 [OK] 클릭<br>
+
+&nbsp;&nbsp;(5) Server Image 생성<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Server Image 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Image Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Image Name, CSP Image ID, CSP Image Name, GuestOS, Description(선택) 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Image Name, CSP Image ID, CSP Image Name, GuestOS, Description(선택) 값 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;＊Assist 버튼을 클릭하면 선택한 Connection에 등록되어있는 CSP Image ID를 조회하여 선택 가능<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택하고 [OK] 클릭<br>
 
-&nbsp;&nbsp;(5) Server Spec 생성<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Server Spec 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Spec Resource를 등록하겠냐는 창이뜨면 [OK] 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Spec Name, CSP Spec Name 값 입력<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;＊Assist 버튼을 클릭하면 선택한 Connection에 등록되어있는 CSP Spec Name을 조회하여 선택 가능<br>
+&nbsp;&nbsp;(6) MyImage (Custom Image) 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. MCIS Info의 Server List에서 원하는 VM 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Server Image 우측의 [Action▼]을 클릭하고 [Create Snapshot]를 클릭<br>
+
+&nbsp;&nbsp;(7) Disk 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. Disk 우측의 [Action▼]을 클릭하고 [Add]를 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Disk Name, Disk Type, Disk Size, Description(선택) 값 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택하고 [OK] 클릭<br>
  
 #### Step 4. Service 생성<br>
 &nbsp;&nbsp;(1) MCIS 생성<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. List Of MCIS 우측의 [Action▼]을 클릭하고 [Manage]의 [New]를 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. MCIS를 생성하겠냐는 창이뜨면 [OK] 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3-1. `<Simple Mode>` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2-1. `<Express Mode>` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Deployment Algorithm에서 Express 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Name 과 Description(선택) 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Servers의 ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/wiki/image/cb-waterstrider-server-add.png) 버튼 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Server Name, Description(선택) 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Spec 옆의 Assist 버튼을 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Priority Option, Limit 설정 후 돋보기 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 아래의 추천 Spec 리스트에서 원하는 Spec 선택하고 [Apply] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Root Disk 값 입력(선택)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 추가 수량에서 생성하고자 하는 Server의 개수를 선택하고 [Done] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Deploy] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2-2. `<Simple Mode>` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Deployment Algorithm에서 Simple 선택<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Name 과 Description(선택) 값 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Servers의 ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/wiki/image/cb-waterstrider-server-add.png) 버튼 클릭<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Server Name, Description(선택) 값 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Provider를 선택하고 해당 CP로 등록한 Connection 선택<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Resource 생성시 생성한 Spec, OS(Image), Access(SSH Key) 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Resource 생성 시 생성한 Spec(또는 Assist를 이용한 추천 Spec), OS(Image 또는 MyImage), Access(SSH Key) 선택<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 추가 수량에서 생성하고자 하는 Server의 개수를 선택하고 [Done] 클릭<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Deploy] 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;3-2. `<Import JSON file>` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;2-3. `<Import JSON file>` <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. MCIS Import 우측의 [Import] 클릭<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 생성해놓은 JSON 파일 선택<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Deploy] 클릭<br>
-&nbsp;&nbsp;&nbsp;&nbsp;3-3. `<Expert Mode>` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;2-4. `<Expert Mode>` <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Deployment Algorithm에서 Expert 선택<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Name 과 Description(선택) 값 입력<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Servers의 Expert를 [On]으로 변경하고 ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/wiki/image/cb-waterstrider-server-add.png) 버튼 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Servers의 ![image](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/wiki/image/cb-waterstrider-server-add.png) 버튼 클릭<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Server Name, Description(선택) 값 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider/Region을 선택하고 해당 CP/Region으로 등록한 Cloud Connection 선택<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* assist 버튼을 클릭하면 등록되어 있는 Data 조회 가능<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. OS Platform, HW Spec 선택하고 [Next]<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* HW Spec 우측의 Assist를 클릭하면 사용자가 원하는 Spec 조건을 조회하여 선택 가능<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Network Name, CIDR Block, Subnet Name을 조회하여 선택하고 [Next]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Security Group, Access(SSH Key)를 조회하여 선택하고 [Next]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 추가 수량에서 생성하고자 하는 Server의 개수를 선택하고 [Done] 클릭<br>
@@ -141,6 +155,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* 입력값 참조 : [CB-Ladybug 멀티클라우드 쿠버네티스 클러스터 생성](https://github.com/cloud-barista/cb-ladybug/wiki/Features-and-usages#1-%EB%A9%80%ED%8B%B0%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EC%BF%A0%EB%B2%84%EB%84%A4%ED%8B%B0%EC%8A%A4-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-%EC%83%9D%EC%84%B1)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. 하단의 Node Configuration 값 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Control Plane의 Provider, Connection Name, Spec을 선택하고 생성할 수(Count)를 입력<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Worker의 Provider, Connection Name, Spec을 선택하고 생성할 수(Count)를 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Worker의 Provider, Connection Name, Spec, Root Disk Type(선택), Root Disk Size(선택)을 선택하고 생성할 수(Count)를 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Worker를 추가로 등록할 때는 하단의 [Worker Add] 버튼 클릭<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Deploy] 클릭<br>
