@@ -158,3 +158,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Worker의 Provider, Connection Name, Spec, Root Disk Type(선택), Root Disk Size(선택)을 선택하고 생성할 수(Count)를 입력<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Worker를 추가로 등록할 때는 하단의 [Worker Add] 버튼 클릭<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Deploy] 클릭<br>
+
+&nbsp;&nbsp;(3) PMKS 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. List Of PMKS 우측의 [Action▼]을 클릭하고 [New/Extend]를 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. PMKS Name 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Version 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Network Resource에서 생성한 VPC ID를 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Subnet과 Security Group을 선택 (다중 선택 가능)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Create Cluster] 클릭<br>
