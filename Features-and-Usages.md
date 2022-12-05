@@ -167,3 +167,19 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Network Resource에서 생성한 VPC ID를 선택<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Subnet과 Security Group을 선택 (다중 선택 가능)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Create Cluster] 클릭<br>
+
+&nbsp;&nbsp;(4) NLB 생성<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. List Of NLB 우측의 [Action▼]을 클릭하고 [New]를 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. NLB Name 값 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Description 입력 (선택)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Cloud Provider를 선택하고 앞서 해당 CP로 등록한 Connection을 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Network Resource에서 생성한 VPC ID를 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Listener 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Protocol 선택, Port 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. Health Check 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Threshold, Interval, Timeout 입력 (선택)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. Target Group 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Protocol 선택, Port 입력<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. Sub Group ID 옆의 [Search] 클릭<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. List에서 Sub Group 선택<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;. [Ok] 클릭<br>
