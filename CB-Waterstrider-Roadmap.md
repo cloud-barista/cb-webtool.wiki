@@ -1,1 +1,1 @@
-![the CB-Waterstrider roadmap](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/wiki/image/cb-weterstrider-roadmap.PNG)
+![the CB-Waterstrider roadmap](https://github.com/cloud-barista/cb-webtool/blob/master/src/static/wiki/image/cb-cortado-webtool-roadmap.PNG)
